@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rafael Souza · Apps e ferramentas</title>
+<meta name="description" content="Rafael Souza cria apps e ferramentas de produtividade de código aberto: o Prumo, organizador de arquivos para Windows, e o Kohako, uma ilha no topo da tela para seus agentes de IA.">
+<meta name="theme-color" content="#eef1eb">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rafael Souza · Apps e ferramentas">
+<meta property="og:description" content="Prumo e Kohako: dois apps de código aberto para Windows, Linux e Android que deixam você no controle.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23c2530a' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="mark" href="#inicio" aria-label="Rafael Souza, início"><i aria-hidden="true"></i>Rafael Souza</a>
+    <nav id="menu" class="nav" aria-label="Principal">
+      <a href="#projetos">Projetos</a>
+      <a href="#como">Como funciona</a>
+      <a href="#abordagem">Abordagem</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-2 top-gh" href="https://github.com/Halfszin">GitHub</a>
+    <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div class="hero-copy" data-enter>
+      <h1>Rafael Souza cria apps de produtividade que deixam você no controle.</h1>
+      <p class="lead">O Prumo arruma suas pastas e mostra o plano antes de mover qualquer arquivo. O Kohako traz seus agentes de IA para o topo da tela e espera a sua aprovação.</p>
+      <div class="actions">
+        <a class="btn btn-1" href="#projetos">Ver os projetos</a>
+        <a class="btn btn-2" href="https://github.com/Halfszin">Abrir o GitHub</a>
+      </div>
+      <p class="facts">3 apps, 1 em desenvolvimento · Windows, Linux e Android · código aberto no GitHub</p>
+    </div>
+
+    <!-- Prumo: plano de organização, réplica em HTML da tela do app -->
+    <div class="frame plan" data-enter style="--delay:.12s">
+      <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><img src="icons/prumo.svg" alt="" width="10" height="20"> Prumo · Downloads</div>
+      <div class="plan-body">
+        <div class="plan-head">
+          <h2 class="plan-title">Plano de organização</h2>
+          <span class="mono muted">6 arquivos</span>
+        </div>
+        <ul class="plan-list" translate="no">
+          <li><span class="mono f">NFe-3526-Kalunga.xml</span><span class="to">Notas fiscais/Kalunga/2026/11</span></li>
+          <li><span class="mono f">contrato-aluguel.pdf</span><span class="to">Documentos/Contratos</span></li>
+          <li><span class="mono f">orcamento-reforma.xlsx</span><span class="to">Planilhas</span></li>
+          <li><span class="mono f">IMG_20261122_1430.jpg</span><span class="to">Imagens/2026</span></li>
+          <li><span class="mono f">node-v22-x64.msi</span><span class="to">Instaladores</span></li>
+          <li><span class="mono f">rascunho sem nome.txt</span><span class="to review">Revisar</span></li>
+        </ul>
+        <div class="plan-foot">
+          <p class="plan-status" role="status">Nada é movido antes de você aprovar.</p>
+          <button class="btn btn-1 btn-sm" type="button" data-plan="approve">Aprovar plano</button>
+          <button class="btn btn-2 btn-sm" type="button" data-plan="undo" hidden>Desfazer tudo</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="projetos">
+  <div class="wrap">
+    <h2 class="h2">Projetos <span>Três apps, um ainda em desenvolvimento.</span></h2>
+    <div class="show">
+      <div class="show-list" role="tablist" aria-label="Projetos">
+        <button class="pick" role="tab" id="tab-prumo" aria-controls="p-prumo" aria-selected="true">
+          <span class="pick-name" translate="no">Prumo <span class="mono muted">v0.19</span></span>
+          <span class="pick-line">Organizador de arquivos para Windows, com tarefas, calendário e notas.</span>
+          <span class="stack"><img src="icons/electron.svg" alt="" width="16" height="16">Electron <img src="icons/capacitor.svg" alt="" width="16" height="16">Capacitor</span>
+        </button>
+        <button class="pick" role="tab" id="tab-kohako" aria-controls="p-kohako" aria-selected="false" tabindex="-1">
+          <span class="pick-name" translate="no">Kohako <span class="mono muted">v0.6.2</span></span>
+          <span class="pick-line">Uma ilha no topo da tela para aprovar o que seus agentes de IA pedem.</span>
+          <span class="stack"><img src="icons/tauri.svg" alt="" width="16" height="16">Tauri <img src="icons/rust.svg" alt="" width="16" height="16">Rust <img src="icons/kotlin.svg" alt="" width="16" height="16">Kotlin</span>
+        </button>
+        <button class="pick" role="tab" id="tab-orbi" aria-controls="p-orbi" aria-selected="false" tabindex="-1">
+          <span class="pick-name"><span translate="no">Orbi</span> <span class="mono muted">v2.0</span> <span class="badge">Em desenvolvimento</span></span>
+          <span class="pick-line">Um notch para Windows com bateria, hora, música e assistente de IA.</span>
+          <span class="stack"><img src="icons/dotnet.svg" alt="" width="16" height="16">.NET 8 <img src="icons/claude.svg" alt="" width="16" height="16">Claude API</span>
+        </button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-prumo" aria-labelledby="tab-prumo">
+        <!-- Prumo: Quadro de tarefas -->
+        <div class="frame board" aria-label="Quadro de tarefas do Prumo" role="img">
+          <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Prumo · Quadro</div>
+          <p class="board-sum mono">4 abertos · 2 vencem em 7 dias · 1 atrasado</p>
+          <div class="cols">
+            <div class="col"><p class="col-h"><i style="--c:#c2530a"></i>A fazer <b>3</b></p>
+              <div class="task"><span>Pagar DAS de novembro</span><small class="late">20 nov · atrasado</small></div>
+              <div class="task"><span>Enviar NF-e ao contador</span><small>28 nov</small></div>
+              <div class="task"><span>Renovar contrato</span><small>05 dez</small></div>
+            </div>
+            <div class="col"><p class="col-h"><i style="--c:#3178c6"></i>Fazendo <b>1</b></p>
+              <div class="task"><span>Revisar orçamento da reforma</span><small class="mono">00:42:10</small><span class="bar"><i style="width:60%"></i></span></div>
+            </div>
+            <div class="col"><p class="col-h"><i style="--c:#2f8a4f"></i>Feito <b>2</b></p>
+              <div class="task done"><span>Organizar Downloads</span><small>hoje</small></div>
+              <div class="task done"><span>Backup das fotos</span><small>ontem</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel-copy">
+          <p>Arruma a pasta Downloads por regras que você lê e edita, mostra o plano antes de mover e desfaz tudo, arquivo por arquivo.</p>
+          <ul class="ticks">
+            <li>Lê notas fiscais (NF-e) e separa por fornecedor, ano e mês</li>
+            <li>Quadro de tarefas, calendário com lembretes e notas no mesmo app</li>
+            <li>Abre no celular Android pela rede de casa, sem conta e sem nuvem</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-1" href="https://github.com/Halfszin/prumo/releases/latest">Baixar para Windows</a>
+            <a class="link" href="https://github.com/Halfszin/prumo">Ver o código</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-kohako" aria-labelledby="tab-kohako" hidden>
+        <!-- Kohako: ilha no topo da tela, redesenhada sem o personagem do Coucou -->
+        <div class="desk">
+          <div class="island">
+            <div class="isl-head"><i class="beacon" aria-hidden="true"></i><b>Claude Code</b><span class="muted">· portfolio</span><span class="mono muted isl-t">agora</span></div>
+            <p class="isl-msg" role="status">Quer executar um comando:</p>
+            <code class="isl-cmd" translate="no">npm run build</code>
+            <div class="isl-acts">
+              <button type="button" data-k="deny">Negar</button>
+              <button type="button" data-k="always">Sempre</button>
+              <button type="button" data-k="allow" class="go">Permitir</button>
+            </div>
+            <button type="button" class="isl-reset" data-k="reset" hidden>Repetir o pedido</button>
+          </div>
+          <div class="pills">
+            <span class="pill"><i style="--c:#3178c6"></i>Gemini CLI · pensando</span>
+            <span class="pill"><i style="--c:#2f8a4f"></i>Codex · concluído</span>
+          </div>
+        </div>
+        <div class="panel-copy">
+          <p>Mostra as sessões dos seus agentes de IA numa ilha no topo da tela. Você aprova, responde e solta arquivos sem trocar de janela.</p>
+          <ul class="ticks">
+            <li>Claude Code, Gemini CLI, Codex, Antigravity e outros</li>
+            <li>App Android para aprovar de onde estiver, por Wi-Fi ou relay</li>
+            <li>Fork do Coucou que mantenho para Windows, Linux e Android, em português</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-1" href="https://github.com/Halfszin/melow/releases/latest">Baixar para Windows</a>
+            <a class="link" href="https://github.com/Halfszin/melow">Ver o código</a>
+          </div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-orbi" aria-labelledby="tab-orbi" hidden>
+        <!-- Orbi: notch fechado (bateria + hora) que abre ao passar o mouse ou ao clicar -->
+        <div class="desk">
+          <div class="orbi">
+            <button class="orbi-bar" type="button" aria-expanded="false" aria-controls="orbi-more" aria-label="Abrir o Orbi">
+              <svg class="ring" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" pathLength="100"/><circle class="lvl" cx="18" cy="18" r="15" pathLength="100" style="--b:72"/><path d="M19 9l-6 10h5l-1 8 6-10h-5z"/></svg>
+              <span class="mono">72%</span><span class="mono orbi-time">14:32</span>
+            </button>
+            <div class="orbi-more" id="orbi-more">
+              <div>
+                <div class="orbi-now"><span class="cover" aria-hidden="true"></span><p><b>Night Shift</b><span>Lo-fi Room</span></p></div>
+                <div class="track"><i style="width:38%"></i></div>
+                <p class="mono orbi-times"><span>1:12</span><span>3:08</span></p>
+                <p class="orbi-ai"><img src="icons/claude.svg" alt="" width="16" height="16"><span>“Me lembra de enviar a NF-e às 17h”<b>Tarefa criada para hoje, 17:00.</b></span></p>
+              </div>
+            </div>
+          </div>
+          <p class="desk-hint">Passe o mouse no notch ou toque nele para abrir.</p>
+        </div>
+        <div class="panel-copy">
+          <p>Um notch discreto no topo do Windows. Fechado, mostra o anel de bateria e a hora. Aberto, mostra a música tocando, o volume e o avatar.</p>
+          <ul class="ticks">
+            <li>Assistente com a API do Claude e ditado por voz local com Whisper</li>
+            <li>Tarefas, notas, calendário, área de transferência e atalhos</li>
+            <li>Uma versão em Tauri está em andamento, para rodar mais leve</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-1" href="https://github.com/Halfszin/notch">Acompanhar no GitHub</a>
+            <a class="link" href="https://github.com/Halfszin/notch/releases/latest">Baixar a versão de teste</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="como">
+  <div class="wrap">
+    <h2 class="h2">Como funciona <span>O caminho de um pedido, do começo ao fim.</span></h2>
+    <div class="flows">
+      <article class="card">
+        <h3>Prumo</h3>
+        <div class="flow">
+          <div class="node">Regras<small>nome e extensão</small></div><i aria-hidden="true" class="wire"></i>
+          <div class="node">Plano<small>você revisa</small></div><i aria-hidden="true" class="wire" style="--d:.4s"></i>
+          <div class="node hot">Aprovar<small>um clique</small></div><i aria-hidden="true" class="wire" style="--d:.8s"></i>
+          <div class="node">Pastas<small>com histórico para desfazer</small></div>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Kohako</h3>
+        <div class="flow">
+          <div class="node">Agente<small>Claude Code, Codex</small></div><i aria-hidden="true" class="wire"></i>
+          <div class="node"><img src="icons/rust.svg" alt="" width="16" height="16">kohako-hook<small>relay em Rust</small></div><i aria-hidden="true" class="wire" style="--d:.4s"></i>
+          <div class="node hot"><img src="icons/tauri.svg" alt="" width="16" height="16">Ilha<small>você decide</small></div><i aria-hidden="true" class="wire" style="--d:.8s"></i>
+          <div class="node"><img src="icons/android.svg" alt="" width="16" height="16">Celular<small>Wi-Fi ou relay</small></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="abordagem">
+  <div class="wrap">
+    <h2 class="h2">Abordagem <span>Três regras que valem nos dois apps.</span></h2>
+    <p class="statement" data-words>Software bom pede licença antes de mexer nas suas coisas e devolve tudo quando você muda de ideia.</p>
+    <ol class="rules">
+      <li><h3>Nada muda sem você ver</h3><p>O Prumo mostra o plano antes de mover. O Kohako para o agente até você responder.</p></li>
+      <li><h3>Seus dados ficam com você</h3><p>Sem conta, sem cookies, sem coleta. A única conexão do Prumo é procurar atualizações, e dá para desligar.</p></li>
+      <li><h3>Teclado em tudo</h3><p>Foco sempre visível e contraste AA nos três temas. No Prumo, até os cartões do Quadro se movem pelas setas.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec close" id="contato">
+  <div class="wrap">
+    <h2 class="h2">Contato <span>Escreva sobre a ferramenta que você quer tirar do papel.</span></h2>
+    <a class="big-mail" translate="no" href="mailto:rafael.carmesin@gmail.com">rafael.carmesin<wbr>@gmail.com</a>
+    <div class="actions">
+      <a class="btn btn-1" href="mailto:rafael.carmesin@gmail.com">Enviar um e-mail</a>
+      <button class="btn btn-2" type="button" data-copy="rafael.carmesin@gmail.com">Copiar o e-mail</button>
+      <a class="link" href="https://github.com/Halfszin">Seguir no GitHub</a>
+      <!-- TODO LinkedIn: adicionar quando o Rafael tiver a URL -->
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-big">Feito à mão, sem framework, como os apps.</p>
+    <p class="foot-small">© 2026 Rafael Souza · Kohako é um fork do <a class="link" href="https://github.com/Louis-CFM/coucou">Coucou</a>, de Louis Raillé · Ícones de tecnologia: Simple Icons (CC0)</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
